@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OBMC Enroll Now</title>
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #f2f5fa;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background-color: #123458;
+        }
+
+        .navbar-brand, .nav-link {
+            color: white !important;
+        }
+
+        .navbar-brand {
+            font-weight: bold;
+        }
+
+        .page-header {
+            background-color: #123458;
+            color: white;
+            padding: 35px 20px;
+            border-radius: 10px;
+        }
+
+        .form-box {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #123458;
+            font-weight: bold;
+        }
+
+        .btn-primary {
+            background-color: #123458;
+            border-color: #123458;
+        }
+
+        .btn-primary:hover {
+            background-color: #0b2742;
+        }
+
+        footer {
+            background-color: #123458;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    
+    <nav class="navbar navbar-expand-sm navbar-dark">
+        <div class="container">
+
+            <a class="navbar-brand" href="#">
+                <img src="https://lh3.google.com/u/0/d/1EXjvHQEdvucCl8YF7hUuQf0IyoiyDSwH=w1909-h915-iv1?auditContext=prefetch" alt="OBMC Logo" height="50">
+                OBMC
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mynavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Enroll Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#enrollment">Enrollment Form</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact Us</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search"
+                        placeholder="Search">
+                    <button class="btn btn-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    
+    <div class="container mt-4 mb-5">
+
+        <div class="row g-4">
+
+           
+            <div class="col-12">
+                <div class="page-header text-center shadow">
+                    <h1 class="display-5">OBMC Enrollment</h1>
+                    <h2 class="text-white">Enroll Now!</h2>
+                    <p class="mt-3 mb-0">
+                        Welcome to OBMC! Start your educational journey with us.
+                        Please complete the enrollment form below.
+                    </p>
+                </div>
+            </div>
+
+
+           
+            <div class="col-12">
+                <div class="bg-light p-4 rounded shadow-sm">
+                    <h2 class="text-center mb-3">Welcome to OBMC</h2>
+
+                    <p class="text-center">
+                        We are excited to welcome new students to our school
+                        community. Fill out the necessary information to begin
+                        your enrollment process.
+                    </p>
+                </div>
+            </div>
+
+
+         
+            <div class="col-12" id="enrollment">
+
+                <form class="form-box border p-4 p-md-5" id="enrollmentForm">
+
+                    <h2 class="text-center mb-4">Student Enrollment Form</h2>
+
+                    <!-- Student Information -->
+                    <h4 class="mb-3">Student Information</h4>
+
+                    <div class="row mb-3">
+
+                        <div class="col-md-6">
+                            <label for="firstName" class="form-label">
+                                First Name
+                            </label>
+                            <input type="text" class="form-control"
+                                id="firstName" placeholder="Enter first name" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="lastName" class="form-label">
+                                Last Name
+                            </label>
+                            <input type="text" class="form-control"
+                                id="lastName" placeholder="Enter last name" required>
+                        </div>
+
+                    </div>
+
+
+                    <div class="row mb-3">
+
+                        <div class="col-md-4">
+                            <label for="birthDate" class="form-label">
+                                Date of Birth
+                            </label>
+                            <input type="date" class="form-control"
+                                id="birthDate" required>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="gender" class="form-label">
+                                Gender
+                            </label>
+                            <select class="form-select" id="gender" required>
+                                <option value="">Select Gender</option>
+                                <option>Male</option>
+                                <option>Female</option>
+                                <option>Prefer not to say</option>
+                            </select>
+                        </div>
+
+                        <div class="col-md-4">
+                            <label for="gradeLevel" class="form-label">
+                                Grade Level
+                            </label>
+                            <select class="form-select" id="gradeLevel" required>
+                                <option value="">Select Grade</option>
+                                <option>Grade 7</option>
+                                <option>Grade 8</option>
+                                <option>Grade 9</option>
+                                <option>Grade 10</option>
+                                <option>Grade 11</option>
+                                <option>Grade 12</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+
+                    <hr class="my-4">
+
+
+                  
+                    <h4 class="mb-3">Contact Information</h4>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">
+                            Email Address
+                        </label>
+                        <input type="email" class="form-control"
+                            id="email" placeholder="example@email.com" required>
+                    </div>
+
+                    <div class="row mb-3">
+
+                        <div class="col-md-6">
+                            <label for="phone" class="form-label">
+                                Contact Number
+                            </label>
+                            <input type="tel" class="form-control"
+                                id="phone" placeholder="09XX-XXX-XXXX" required>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label for="address" class="form-label">
+                                Home Address
+                            </label>
+                            <input type="text" class="form-control"
+                                id="address" placeholder="Enter your address" required>
+                        </div>
+
+                    </div>
+
+
+                    <hr class="my-4">
+
+
+                    <h4 class="mb-3">Parent / Guardian Information</h4>
+
+                    <div class="mb-3">
+                        <label for="guardian" class="form-label">
+                            Parent / Guardian Name
+                        </label>
+                        <input type="text" class="form-control"
+                            id="guardian" placeholder="Enter full name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="guardianContact" class="form-label">
+                            Parent / Guardian Contact Number
+                        </label>
+                        <input type="tel" class="form-control"
+                            id="guardianContact" placeholder="09XX-XXX-XXXX" required>
+                    </div>
+
+
+                    <hr class="my-4">
+
+
+                    
+                    <h4 class="mb-3">Additional Information</h4>
+
+                    <div class="mb-3">
+                        <label class="form-label">Preferred Learning Mode</label>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio"
+                                name="learningMode" id="faceToFace"
+                                value="Face-to-Face" required>
+                            <label class="form-check-label" for="faceToFace">
+                                Face-to-Face
+                            </label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="radio"
+                                name="learningMode" id="online"
+                                value="Online">
+                            <label class="form-check-label" for="online">
+                                Online
+                            </label>
+                        </div>
+                    </div>
+
+
+                    <div class="mb-4">
+                        <label for="message" class="form-label">
+                            Other Concerns or Questions
+                        </label>
+                        <textarea class="form-control" id="message"
+                            rows="4" placeholder="Write your message here..."></textarea>
+                    </div>
+
+
+        
+                    <div class="form-check mb-4">
+                        <input class="form-check-input" type="checkbox"
+                            id="agreement" required>
+                        <label class="form-check-label" for="agreement">
+                            I confirm that all information provided is true
+                            and correct.
+                        </label>
+                    </div>
+
+
+                    <!-- Submit Button -->
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary btn-lg px-5">
+                            Submit Enrollment
+                        </button>
+
+                        <button type="reset" class="btn btn-secondary btn-lg px-4">
+                            Clear Form
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+
+            <div class="col-12" id="contact">
+                <div class="bg-light p-4 rounded shadow-sm text-center">
+                    <h2>Contact Us</h2>
+                    <p class="mb-1">
+                        Have questions about enrollment? Feel free to contact us.
+                    </p>
+                    <p class="mb-0">
+                        <strong>Email:</strong> info@obmc.ph
+                    </p>
+                </div>
+            </div>
+
+
+         
+            <div class="col-12">
+                <footer class="text-center mt-3 rounded">
+                    <p class="mb-0">
+                        &copy; 2026 OBMC Enrollment Page | All Rights Reserved
+                    </p>
+                </footer>
+            </div>
+
+        </div>
+    </div>
+
+
+
+</body>
+</html>
